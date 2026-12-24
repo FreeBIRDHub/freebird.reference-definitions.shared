@@ -1,0 +1,625 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/classification.csv",
+      "row_selector": "All rows from the corresponding official ECB export table, projected onto the existing module headers",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "semantic_type": "classification",
+      "sha256": "b3382038b791626cfa92d0fe77618a8d645a6334d10380b3e5320681804fb40c",
+      "source_file": "artefacts/smcubes_artefacts/classification.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/classification_assignment.csv",
+      "row_selector": "All rows from the corresponding official ECB export table, projected onto the existing module headers",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "semantic_type": "classification_assignment",
+      "sha256": "2f32cf31e4ba95c9cbfd2f387d10cc621e39364e755f07092bcacd449fb0886d",
+      "source_file": "artefacts/smcubes_artefacts/classification_assignment.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/domain.csv",
+      "row_selector": "All rows from the corresponding official ECB export table, projected onto the existing module headers",
+      "rows_expected": 235,
+      "rows_written": 235,
+      "semantic_type": "domain",
+      "sha256": "86b0ffc2aba2ef3c9a7202555113618ac34da6cdf375058a75ff0566e16f3ad0",
+      "source_file": "artefacts/smcubes_artefacts/domain.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/facet.csv",
+      "row_selector": "All rows from the corresponding official ECB export table, projected onto the existing module headers",
+      "rows_expected": 119,
+      "rows_written": 119,
+      "semantic_type": "facet",
+      "sha256": "ddf11ecfa70759fad5ea68adc886d24b6e7321199b42ebfe2278c723f0a346da",
+      "source_file": "artefacts/smcubes_artefacts/facet.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/facet_item.csv",
+      "row_selector": "All rows from the corresponding official ECB export table, projected onto the existing module headers",
+      "rows_expected": 134,
+      "rows_written": 134,
+      "semantic_type": "facet_item",
+      "sha256": "0347a9bf614044cc55d51e552d63b934a9984639fc430eb15ae5b9a78d8009e6",
+      "source_file": "artefacts/smcubes_artefacts/facet_item.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/framework.csv",
+      "row_selector": "All rows from the corresponding official ECB export table, projected onto the existing module headers",
+      "rows_expected": 4,
+      "rows_written": 4,
+      "semantic_type": "framework",
+      "sha256": "61bdc19d1af7af00d489f26930afcadda305d2b2560365a1acb53ebc5889bcfc",
+      "source_file": "artefacts/smcubes_artefacts/framework.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/framework_version.csv",
+      "row_selector": "All rows from the corresponding official ECB export table, projected onto the existing module headers",
+      "rows_expected": 4,
+      "rows_written": 4,
+      "semantic_type": "framework_version",
+      "sha256": "5257f8b3223e94875726dd70599085772dd3a1f839e0b398adfd2eaa78e2851d",
+      "source_file": "artefacts/smcubes_artefacts/framework_version.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/legal_reference.csv",
+      "row_selector": "All rows from the corresponding official ECB export table, projected onto the existing module headers",
+      "rows_expected": 366,
+      "rows_written": 366,
+      "semantic_type": "legal_reference",
+      "sha256": "3c9a2cd8ac8270f7a7a565ec89d9bb20825b667f40ca91059cb6d8d81634e27a",
+      "source_file": "artefacts/smcubes_artefacts/legal_reference.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/legal_text.csv",
+      "row_selector": "All rows from the corresponding official ECB export table, projected onto the existing module headers",
+      "rows_expected": 38,
+      "rows_written": 38,
+      "semantic_type": "legal_text",
+      "sha256": "dad1f541eb17429730cd4ec6d5fead4025dacb41da7713ed3b50d9e7b7d055b1",
+      "source_file": "artefacts/smcubes_artefacts/legal_text.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/maintenance_agency.csv",
+      "row_selector": "All rows from the corresponding official ECB export table, projected onto the existing module headers; plus the requested FreeBIRD supplement recorded in freebird_supplement",
+      "rows_expected": 2,
+      "rows_written": 2,
+      "semantic_type": "maintenance_agency",
+      "sha256": "3c361399d1349f5fb98b73c3c6c786cc4ba685c219d984ccb1a8cd1b3d6e9b1f",
+      "source_file": "artefacts/smcubes_artefacts/maintenance_agency.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/member.csv",
+      "row_selector": "All rows from the corresponding official ECB export table, projected onto the existing module headers",
+      "rows_expected": 8746,
+      "rows_written": 8746,
+      "semantic_type": "member",
+      "sha256": "4834507ded7edb6a3a5b51378bc97446404cddcb5358c2df95165fdc1d942832",
+      "source_file": "artefacts/smcubes_artefacts/member.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/variable.csv",
+      "row_selector": "All rows from the corresponding official ECB export table, projected onto the existing module headers; plus the requested FreeBIRD supplement recorded in freebird_supplement",
+      "rows_expected": 1946,
+      "rows_written": 1946,
+      "semantic_type": "variable",
+      "sha256": "9fd245968a5ec3c3ad6f12420e35e0afa3bb19d9e71327cde102fab04975c816",
+      "source_file": "artefacts/smcubes_artefacts/variable.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/variable_set.csv",
+      "row_selector": "reference/shared definition rows",
+      "rows_expected": 2287,
+      "rows_written": 2287,
+      "semantic_type": "variable_set",
+      "sha256": "da315e24b700b6ebc3093e772b58d411d2dffaec5a2a70ab60f74374eeffb5f5",
+      "source_file": "artefacts/smcubes_artefacts/variable_set.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/variable_set_enumeration.csv",
+      "row_selector": "empty schema artefact",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "semantic_type": "variable_set_enumeration",
+      "sha256": "226196bf8e25eba484406f7269b11f5d39af3614e1801c0f6b24a8d32ca29136",
+      "source_file": "artefacts/smcubes_artefacts/variable_set_enumeration.csv"
+    }
+  ],
+  "based_on_release": {
+    "branch": "regcommunity-demo-1.2.0",
+    "commit": "cd3002af36172e578421b9489dd4e50a984a775e",
+    "note": "Updated module content and metadata; see Git history and RELEASE_NOTES.md.",
+    "repository_url": "https://github.com/regcommunity/freebird.eil67.reference-definitions.shared"
+  },
+  "copied_from": {
+    "branch": "v1.2.0",
+    "commit": "61c91fad23f46c85e870ba253aaf42dfd80d27c8",
+    "repository_url": "https://github.com/BIRD-Software-Solutions/freebird.eil67.reference-definitions.shared"
+  },
+  "dependency_types": {
+    "derived_from": [],
+    "references": []
+  },
+  "dependency_versions": {},
+  "ecb_import": {
+    "baseline_commit": "696bd6d7f34df25af1d2ebaa1b04a85d221e1cbc",
+    "conversion": "Preserve destination header names and order; copy all source rows and matching field values exactly. Omit source-only columns. Generate missing technical ID values above the maximum for that table in the snapshotted module set. Preserve files absent from the export.",
+    "download_directory": "entities-11_11_2026_9_57_19 AM",
+    "files": {
+      "artefacts/smcubes_artefacts/classification.csv": {
+        "added_target_columns": [
+          "CATEGORY"
+        ],
+        "old_rows": 0,
+        "omitted_source_columns": [],
+        "output_sha256": "3df1bc264af7fac8febd7fe59eb4a6bf17434cabd54ccb3a59d6ec0b0550ea97",
+        "rows": 0,
+        "source_sha256": "5aa3d07bcaaf99a6550818b264eeea2ea891ea11032010e54cb1a11849bfaec3",
+        "target_header": [
+          "MAINTENANCE_AGENCY_ID",
+          "CLASSIFICATION_ID",
+          "CODE",
+          "NAME",
+          "CATEGORY",
+          "DESCRIPTION",
+          "VALID_FROM",
+          "VALID_TO"
+        ]
+      },
+      "artefacts/smcubes_artefacts/classification_assignment.csv": {
+        "added_target_columns": [
+          "ID"
+        ],
+        "old_rows": 0,
+        "omitted_source_columns": [],
+        "output_sha256": "d66d2e765c3b17b616330a7398dedbe7b7054128adcdc2302abd3b33919ad6bd",
+        "rows": 0,
+        "source_sha256": "5228d195faf5e807a0bee742ca388055fef7db7b59d4b10989085bc57d6ae1a7",
+        "target_header": [
+          "ID",
+          "MAINTENANCE_AGENCY_ID",
+          "OBJECT_TYPE",
+          "OBJECT_ID",
+          "CLASSIFICATION_ID",
+          "VALID_FROM",
+          "VALID_TO"
+        ]
+      },
+      "artefacts/smcubes_artefacts/domain.csv": {
+        "added_target_columns": [],
+        "old_rows": 176,
+        "omitted_source_columns": [],
+        "output_sha256": "86ce82fa2db091a052d637bfa07d2d37bfc789c860b5280e2072bd85144d4223",
+        "rows": 235,
+        "source_sha256": "80fdd06d44c7e38aa944be4610dff67cbf9d5e30ca0f0872f9666112f1dc9ddc",
+        "target_header": [
+          "MAINTENANCE_AGENCY_ID",
+          "DOMAIN_ID",
+          "NAME",
+          "IS_ENUMERATED",
+          "DESCRIPTION",
+          "DATA_TYPE",
+          "CODE",
+          "FACET_ID",
+          "IS_REFERENCE",
+          "VALID_FROM",
+          "VALID_TO"
+        ]
+      },
+      "artefacts/smcubes_artefacts/facet.csv": {
+        "added_target_columns": [],
+        "old_rows": 15,
+        "omitted_source_columns": [],
+        "output_sha256": "aa2a387801d66df20b8efc5e36d347641d43a8da0995190c1d372044b59a5ff0",
+        "rows": 119,
+        "source_sha256": "cf35d1f9a8d086104891841b57fb6f13261596424829b7c9bb683be2369ea8cd",
+        "target_header": [
+          "MAINTENANCE_AGENCY_ID",
+          "FACET_ID",
+          "CODE",
+          "NAME",
+          "FACET_VALUE_TYPE",
+          "VALID_FROM",
+          "VALID_TO"
+        ]
+      },
+      "artefacts/smcubes_artefacts/facet_item.csv": {
+        "added_target_columns": [
+          "ID"
+        ],
+        "generated_id_range": [
+          53,
+          186
+        ],
+        "old_rows": 26,
+        "omitted_source_columns": [],
+        "output_sha256": "fc1220161ce67288beb6ee1d6fd9864adcd45d9011f84a2b6d5025698ccbce7e",
+        "rows": 134,
+        "source_sha256": "3e6241a788c6cb76cc341440265c6b4f1abb4a884907013a338f5594bd66c431",
+        "target_header": [
+          "ID",
+          "MAINTENANCE_AGENCY_ID",
+          "FACET_ID",
+          "FACET_ITEM_TYPE",
+          "OBSERVATION_VALUE",
+          "VALID_FROM",
+          "VALID_TO"
+        ]
+      },
+      "artefacts/smcubes_artefacts/framework.csv": {
+        "added_target_columns": [],
+        "old_rows": 3,
+        "omitted_source_columns": [
+          "REPORTING_POPULATION",
+          "OTHER_LINKS",
+          "ORDER_NUMBER",
+          "FRAMEWORK_STATUS",
+          ""
+        ],
+        "output_sha256": "38b968332ef02c3fe32178043d202864ec4fb8c174bb607febf94cd944bc8730",
+        "rows": 4,
+        "source_sha256": "9d0aef283fd6bb6183b8fe834741b59123963e1a64078e10a7aba10333e3c80f",
+        "target_header": [
+          "MAINTENANCE_AGENCY_ID",
+          "FRAMEWORK_ID",
+          "NAME",
+          "CODE",
+          "DESCRIPTION"
+        ]
+      },
+      "artefacts/smcubes_artefacts/framework_version.csv": {
+        "added_target_columns": [
+          "ID"
+        ],
+        "generated_id_range": [
+          7,
+          10
+        ],
+        "old_rows": 2,
+        "omitted_source_columns": [
+          ""
+        ],
+        "output_sha256": "6285675634bac9c7d418a70a09e2689317366d2d98c238a698cf0a339a48b7bf",
+        "rows": 4,
+        "source_sha256": "0a0feb722a42295f0964b978e752989973844dfac7e287ef367b422b058a1df5",
+        "target_header": [
+          "ID",
+          "MAINTENANCE_AGENCY_ID",
+          "FRAMEWORK_ID",
+          "VERSION_ID",
+          "IS_DRAFT",
+          "VALID_FROM",
+          "VALID_TO"
+        ]
+      },
+      "artefacts/smcubes_artefacts/legal_reference.csv": {
+        "added_target_columns": [
+          "ID"
+        ],
+        "generated_id_range": [
+          1,
+          366
+        ],
+        "old_rows": 0,
+        "omitted_source_columns": [],
+        "output_sha256": "fb3858c3303706b171c914f110b86d39d773bd36af8498c49bbae70312d5d7b3",
+        "rows": 366,
+        "source_sha256": "4b482b143d1b41d0acd450eb552fd6fcaab1a18361f2e9c0e074d25d6b9906f4",
+        "target_header": [
+          "ID",
+          "MAINTENANCE_AGENCY_ID",
+          "LEGAL_TEXT_ID",
+          "OBJECT_TYPE",
+          "OBJECT_ID",
+          "ARTICLE",
+          "VALID_FROM",
+          "VALID_TO"
+        ]
+      },
+      "artefacts/smcubes_artefacts/legal_text.csv": {
+        "added_target_columns": [],
+        "old_rows": 0,
+        "omitted_source_columns": [],
+        "output_sha256": "b17b7ab8291d6f76c3fc14dbab0a42c5b74db01630550779aa0f6b64b4c8d06f",
+        "rows": 38,
+        "source_sha256": "9155c8556a8cb6011dc0401ba809a302b1aa2df44d5665fffcad15d98e896331",
+        "target_header": [
+          "LEGAL_TEXT_ID",
+          "MAINTENANCE_AGENCY_ID",
+          "LEGAL_CODE",
+          "LEGAL_DESCRIPTION",
+          "BUSINESS_DESCRIPTION",
+          "LEGAL_TEXT_URL",
+          "VALID_FROM",
+          "VALID_TO"
+        ]
+      },
+      "artefacts/smcubes_artefacts/maintenance_agency.csv": {
+        "added_target_columns": [],
+        "old_rows": 7,
+        "omitted_source_columns": [
+          "DELETED"
+        ],
+        "output_sha256": "38791eca4bc1b00598249084cac2eb21f51e6d56b952057bfcd55b7a04bf8f08",
+        "rows": 1,
+        "source_sha256": "251d52291435fa64daea7fcab33022531a5cc9f64f40184d5d5eb3cf8fd8093c",
+        "target_header": [
+          "MAINTENANCE_AGENCY_ID",
+          "CODE",
+          "NAME",
+          "DESCRIPTION"
+        ]
+      },
+      "artefacts/smcubes_artefacts/member.csv": {
+        "added_target_columns": [],
+        "old_rows": 11005,
+        "omitted_source_columns": [],
+        "output_sha256": "8a69ee74f028d47f6703f712bc78d734b1103f1d0fa6f763bfa8b3a7c51fb933",
+        "rows": 8746,
+        "source_sha256": "2f121a129f9737f50859c7c8580dfafa81e3f865a18eaf34a9fa13ad9d85aa96",
+        "target_header": [
+          "MAINTENANCE_AGENCY_ID",
+          "MEMBER_ID",
+          "CODE",
+          "NAME",
+          "DOMAIN_ID",
+          "DESCRIPTION",
+          "VALID_FROM",
+          "VALID_TO"
+        ]
+      },
+      "artefacts/smcubes_artefacts/variable.csv": {
+        "added_target_columns": [],
+        "old_rows": 803,
+        "omitted_source_columns": [],
+        "output_sha256": "cd60739597fe81ec8ef33670e50ad981a21d3d81f42b5043932722dc1388e509",
+        "rows": 1828,
+        "source_sha256": "975fd5481bf1781e97f0191a36cabb48dbc4c054f4581d152d5bf86d6749952b",
+        "target_header": [
+          "MAINTENANCE_AGENCY_ID",
+          "VARIABLE_ID",
+          "CODE",
+          "NAME",
+          "DOMAIN_ID",
+          "DESCRIPTION",
+          "PARENT_VARIABLE_ID",
+          "VALID_FROM",
+          "VALID_TO"
+        ]
+      }
+    },
+    "imported_on": "2026-11-12",
+    "preserved_files": [
+      {
+        "file": "artefacts/smcubes_artefacts/variable_set.csv",
+        "reason": "No corresponding CSV in the ECB download.",
+        "rows": 2287,
+        "sha256": "f59704c7a808391f720bcd0ae5d4ba757fc6611a22b41807cbf05e2148bc8cd6"
+      },
+      {
+        "file": "artefacts/smcubes_artefacts/variable_set_enumeration.csv",
+        "reason": "No corresponding CSV in the ECB download.",
+        "rows": 0,
+        "sha256": "226196bf8e25eba484406f7269b11f5d39af3614e1801c0f6b24a8d32ca29136"
+      }
+    ],
+    "source": "ECB BIRD export downloaded by the repository owner"
+  },
+  "extracted_from": {
+    "branch": "feat/f04_05_inline",
+    "commit": "e00d0d4f9a84f52034e9b0d2a8587c2ce9466995",
+    "path": "modules/freebird.eil67.reference-definitions.shared",
+    "repository_url": "https://github.com/BIRD-Software-Solutions/modular_artifacts_eil_67_sm2"
+  },
+  "freebird_supplement": {
+    "added_on": "2026-11-12",
+    "baseline_commit": "89dacd171e6c56f00ff1f49f53d8f5f2fdb22648",
+    "baseline_tag": "v3.0.0-ecb.1",
+    "eil_commit": "597594a87ac754623964e8b3e9321566c7414189",
+    "files": {
+      "maintenance_agency.csv": {
+        "baseline_sha256": "38791eca4bc1b00598249084cac2eb21f51e6d56b952057bfcd55b7a04bf8f08",
+        "rows_added": 3,
+        "rows_after": 4,
+        "rows_before": 1,
+        "sha256": "99ad23d38eb1398390f9686d90c4d08ef80493f9b2c4551e3a2439de008d8ac4"
+      },
+      "variable.csv": {
+        "baseline_sha256": "cd60739597fe81ec8ef33670e50ad981a21d3d81f42b5043932722dc1388e509",
+        "rows_added": 118,
+        "rows_after": 1946,
+        "rows_before": 1828,
+        "sha256": "c0669a0fea2c39c26c52777ca2d7d33b12eebe24db9bce87c872571aa7dc704c"
+      }
+    },
+    "historical_definitions_tag": "v2.0.0",
+    "maintenance_agencies_added": [
+      "ECB",
+      "ECB6",
+      "USER"
+    ],
+    "new_cube_variable_ids": [
+      "CSH_HND_IFRS_uniqueID",
+      "CSH_HND_NGAAP_uniqueID",
+      "ETD_LBLTY_PSTN_SYNTHTC_SCRTSTN_ASSGNMNT_uniqueID",
+      "OTC_DRVTV_INSTRMNT_SYNTHTC_SCRTSTN_ASSGNMNT_uniqueID",
+      "PRVSNS_ASSCTD_WTH_CRDT_FCLTY_uniqueID",
+      "PRVSNS_ASSCTD_WTH_OFF_BLNC_SHT_ITM_GIVEN_uniqueID",
+      "SYNTHTC_SCRTSTN_uniqueID",
+      "TRNCH_SYNTHTC_SCRTSTN_SCRTSTN_SPCL_PRPS_ENTTY_uniqueID"
+    ],
+    "normalization": "Historical synthetic variables used REF/String. Assign the local USER agency and the official STRNG string domain so the new rows have resolvable references. Preserve all other historical fields; new cube-specific IDs follow the same naming pattern.",
+    "official_rows_unchanged": true,
+    "restored_variable_ids": [
+      "ASST_PL_CLLTRL_RCVD_ASSGNMNT_uniqueID",
+      "ASST_PL_EXCHNG_TRDBL_DRVTV_PSTN_ASSGNMNT_uniqueID",
+      "ASST_PL_INSTRMNT_ASSGNMNT_uniqueID",
+      "ASST_PL_LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_ASSGNMNT_uniqueID",
+      "ASST_PL_NN_BLNC_SHT_RCGNSD_SCRTY_PSTN_ASSGNMNT_uniqueID",
+      "ASST_PL_uniqueID",
+      "BLNC_SHT_NTTNG_uniqueID",
+      "BLNC_SHT_RCGNSD_NN_BLNC_SHT_RCGNSD_SCRTY_PSTN_uniqueID",
+      "CLLTRL_GVN_INSTRMNT_DBT_SCRTY_ISSD_ASSGNMNT_uniqueID",
+      "CLLTRL_RL_uniqueID",
+      "CLLTRL_uniqueID",
+      "CRDT_FCLTY_CLLTRL_ASSGNMNT_uniqueID",
+      "CRDT_FCLTY_CLLTRL_RCVD_INSTRMNT_ASSGNMNT_uniqueID",
+      "CRDT_FCLTY_ENTTY_RL_ASSGNMNT_uniqueID",
+      "CRDT_FCLTY_uniqueID",
+      "CRDT_RSK_MTGTN_ASSGNMNT_uniqueID",
+      "CRDT_TRNSFR_OTHR_SCRTSTN_CVRD_BND_PRGRM_uniqueID",
+      "CVRD_BND_ISSNC_uniqueID",
+      "CVRD_BND_PRGRMM_RLVNT_RGM_EXCSS_uniqueID",
+      "CVRD_BND_PRGRM_uniqueID",
+      "DBT_SCRTY_ISSD_HDG_uniqueID",
+      "DBT_SCRTY_ISSD_PRTCN_ARRNGMNT_GVN_ASSGNMNT_uniqueID",
+      "DBT_SCRTY_ISSD_TRDTNL_SCRTSTN_ASSGNMNT_uniqueID",
+      "DBT_SCRTY_ISSD_uniqueID",
+      "ENTTY_RL_uniqueID",
+      "EQT_INSTRMNT_NT_SCRT_HDG_uniqueID",
+      "EXCHNG_TRDBL_DRVTV_PSTN_PRTCN_ARRNGMNT_ASSGNMNT_uniqueID",
+      "EXCHNG_TRDBL_DRVTV_PSTN_RL_uniqueID",
+      "EXCHNG_TRDBL_DRVTV_PSTN_uniqueID",
+      "FNDMNTL_RVW_TRDNG_BK_STNDRD_APPRCH_RSK_MSR_ETD_PSTNS_uniqueID",
+      "FNDMNTL_RVW_TRDNG_BK_STNDRD_APPRCH_RSK_MSR_FR_SCRTY_PSTNS_uniqueID",
+      "FNDMNTL_RVW_TRDNG_BK_STNDRD_APPRCH_RSK_MSR_OTC_PSTNS_uniqueID",
+      "FNNCL_CNTRCT_uniqueID",
+      "FNNCL_GRNT_INSTRMNT_DBT_SCRT_DBT_SCRTY_ASSGNMNT_uniqueID",
+      "FR_VL_DCRS_CNTNGNT_ENCMBRNC_uniqueID",
+      "GRP_KY_MNGMNT_PRSNLL_ASSGNMNT_uniqueID",
+      "GRP_uniqueID",
+      "IMMDT_PRNT_ENTRPRS_ASSGNMNT_uniqueID",
+      "INSTRMNT_CLLTRL_ASSGNMNT_uniqueID",
+      "INSTRMNT_CLLTRL_INSTRMNT_ASSGNMNT_uniqueID",
+      "INSTRMNT_ENTTY_RL_ASSGNMNT_uniqueID",
+      "INSTRMNT_HDGD_EXCHNG_TRDBL_DRVTV_uniqueID",
+      "INSTRMNT_HDGD_OTC_DRVTV_uniqueID",
+      "INSTRMNT_PRTCTN_ARRNGMNT_ASSGNMNT_uniqueID",
+      "INSTRMNT_RL_uniqueID",
+      "INSTRMNT_uniqueID",
+      "INTRNL_GRP_RL_uniqueID",
+      "INTRST_RT_RSK_HDG_PRTFL_uniqueID",
+      "INVSTMNT_PRPRTY_TKN_PSSSSN_uniqueID",
+      "LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_CLLTRL_RCVD_ASSGNMNT_uniqueID",
+      "LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_NGAAP_FDCRY_ITM_uniqueID",
+      "LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_TKN_PSSSN_uniqueID",
+      "LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_uniqueID",
+      "LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_RSK_DT_uniqueID",
+      "LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_uniqueID",
+      "LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRTCTN_ARRNGMNT_RCVD_ASSGNMNT_uniqueID",
+      "LNG_NN_BLNC_SHT_RCGNSD_SCRTY_PSTN_CLLTRL_RCVD_ASSGNMNT_uniqueID",
+      "LNG_NN_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRTCTN_ARRNGMNT_RCVD_ASSGNMNT_uniqueID",
+      "LNG_SHRT_BLNC_SHT_RCGNSD_SCRTY_PSTN_HDG_uniqueID",
+      "LNG_SHRT_BLNC_SHT_RCGNSD_SCRTY_PSTN_uniqueID",
+      "LNKD_ENTRPRS_ASSGNMNT_uniqueID",
+      "LN_AND_ADVNC_HDG_uniqueID",
+      "MSTR_AGRMNT_ENTTY_RL_ASSGNMNT_uniqueID",
+      "MSTR_AGRMNT_FNNCL_CNTRCT_ASSGNMNT_uniqueID",
+      "MSTR_AGRMNT_uniqueID",
+      "NN_BLNC_SHT_RCGNSD_SCRTY_PSTN_NGAAP_FDCRY_ITM_uniqueID",
+      "NN_FNNCL_ASST_uniqueID",
+      "NN_FNNCL_LBLTY_uniqueID",
+      "NTRL_PRSN_KY_MNGMNT_PRSNLL_ASSGNMNT_uniqueID",
+      "OTC_DRVTV_HDG_uniqueID",
+      "OTHR_PRTY_ID_uniqueID",
+      "PRPRTY_PLNT_EQPMNT_TKN_PSSSSN_uniqueID",
+      "PRTCTN_ARRNGMNT_RL_uniqueID",
+      "PRTCTN_ARRNGMNT_uniqueID",
+      "PRTCTN_PRTCTN_PRVD_ASSGNMNT_uniqueID",
+      "PRTNR_ENTRPRS_ASSGNMNT_uniqueID",
+      "PRTY_CD_uniqueID",
+      "PRTY_PRVS_PRD_DT_uniqueID",
+      "PRTY_uniqueID",
+      "RPRCHS_TRNSCTN_GLD_GVN_ASSGNMNT_uniqueID",
+      "RPRCHS_TRNSCTN_LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_GVN_ASSGNMNT_uniqueID",
+      "RPRCHS_TRNSCTN_NN_BLNC_SHT_RCGNSD_SCRTY_PSTN_ASSGNMNT_uniqueID",
+      "RSK_FAC_SA_uniqueID",
+      "RTNG_AGNCY_EXCSS_MTHDLGY_CVRD_BND_PRGRMM_ASSGNMNT_uniqueID",
+      "RTNG_AGNCY_uniqueID",
+      "RTNG_GRD_CNTRL_BNK_PRVT_SCTR_CMPN_ASSGNMNT_uniqueID",
+      "RTNG_GRD_CNTRY_ASSGNMNT_uniqueID",
+      "RTNG_GRD_ISS_BSD_RTNG_SSTM_DBT_SCRTY_ASSGNMNT_uniqueID",
+      "RTNG_GRD_uniqueID",
+      "RTNG_SYSTM_APPLD_LGL_PRSN_uniqueID",
+      "RTNG_SYSTM_uniqueID",
+      "SBSDRY_JNT_VNTR_ASSCT_OTHR_ORGNSTN_ASSGNMNT_uniqueID",
+      "SCRTY_BRRWNG_CMPNNT_SCRTY_CLLTRL_ASSGNMNT_uniqueID",
+      "SCRTY_BRRWNG_LNDNG_TRNSCTN_INCLDNG_CSH_CLLTRL_uniqueID",
+      "SCRTY_CLLTRL_LNDNG_CMPNNT_SCRTY_CLLTRL_ASSGNMNT_uniqueID",
+      "SCRTY_ENTTY_RL_ASSGNMNT_uniqueID",
+      "SCRTY_EXCHNG_TRDBL_DRVTV_uniqueID",
+      "SCRTY_HDGD_EXCHNG_TRDBL_DRVTV_uniqueID",
+      "SCRTY_LNDNG_CMPNNT_SCRTY_ASSGNMNT_uniqueID",
+      "SCRTY_PSTN_HDGD_OTC_DRVTV_uniqueID",
+      "SCRTY_PSTN_uniqueID",
+      "SGNFCNT_CRRNCY_DPRCTN_CNTNGNT_ENCMBRNC_uniqueID",
+      "SHRT_BLNC_SHT_RCGNSD_SCRTY_PSTN_NGAAP_FDCRY_ITM_uniqueID",
+      "SHRT_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_uniqueID",
+      "SYNDCTD_CNTRCT_uniqueID",
+      "TRDTNL_SCRTSTN_uniqueID",
+      "TRNCH_SYNTHTC_SCRTSTN_WTHT_SSPE_DPST_uniqueID",
+      "TRNCH_SYNTHTC_SCRTSTN_WTHT_SSPE_FNNCL_GRNT_uniqueID",
+      "TRNCH_TRDTNL_SCRTSTN_uniqueID",
+      "test_id"
+    ],
+    "synthetic_items_covered": 234,
+    "synthetic_variables_added": 118,
+    "variable_domain": "STRNG",
+    "variable_maintenance_agency": "USER"
+  },
+  "module_id": "freebird.reference-definitions.shared",
+  "module_type": "reference_definitions",
+  "notes": [
+    "Reference and shared definition rows from the flat SM Cubes export.",
+    "Coordinated RBirdwatcher release v9.5.0; all selected content-module dependencies use v9.5.0.",
+    "Coordinated RBirdwatcher release v9.6.0; dependency tags and exact commit pins updated together.",
+    "Coordinated RBirdwatcher release v9.7.0; dependency tags and exact commit pins updated together.",
+    "BIRD 6.8 header-alignment testing branch based on v9.7.0; see BIRD_6_8_HEADER_MIGRATION.json for preserved values and compatibility.",
+    "FreeBIRDHub v0.9.1 copies the verified RBirdwatcher BIRD 6.8 content; dependencies select v0.9.1 tags and exact FreeBIRDHub commits.",
+    "v0.9.2: coordinated module versions, tags and exact dependency commits; content preserved.",
+    "v0.9.3: coordinated FINREP module and test-suite release with exact dependency pins; includes the published F04.01 parent cube-link repair.",
+    "FreeBIRDHub release v0.9.6; module version, dependency versions, dependency tags and exact commit pins updated together.",
+    "FreeBIRDHub release v0.9.8; content of BIRD-Software-Solutions freebird.reference-definitions.shared v0.9.8 (ef323d4981bb), with release repository URLs and exact dependency commit pins pointing at FreeBIRDHub.",
+    "FreeBIRDHub release v0.9.9: content unchanged; dependencies pinned to their v0.9.9 commits.",
+    "FreeBIRDHub release v0.9.10: content unchanged; dependencies pinned to their v0.9.10 commits.",
+    "FreeBIRDHub release v0.9.11: content unchanged; dependencies pinned to their v0.9.11 commits.",
+    "FreeBIRDHub release v0.9.12: content unchanged; dependencies pinned to their v0.9.12 commits.",
+    "FreeBIRDHub release v0.9.13: content unchanged; dependencies pinned to their v0.9.13 commits.",
+    "FreeBIRDHub release v0.9.14: content unchanged; dependencies pinned to their v0.9.14 commits.",
+    "FreeBIRDHub release v0.9.15: content unchanged; dependencies pinned to their v0.9.15 commits."
+  ],
+  "origin_repository_source": {
+    "branch": "v0.9.3",
+    "commit": "0354235f2ad1e67dcfdf0a690a6eb533bb803aa7",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.eil67.reference-definitions.shared"
+  },
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-definitions.shared"
+  },
+  "smcubes_standard": "2.0",
+  "source_commit": "7591fcfbd9600f9eed29e569939ecb960a334a70",
+  "source_repo": "https://github.com/BIRD-Software-Solutions/modular_artifacts_eil_67_sm2",
+  "status": "release",
+  "version": "v1.3.0"
+}

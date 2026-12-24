@@ -1,0 +1,10 @@
+{
+  "source_repository": "https://github.com/regcommunity/freebird.eil67.reference-definitions.shared",
+  "source_commit": "42c2ada4b4c0d98adcf2651ea35de5771bd9ff0c",
+  "source_tag": "v2.0.0",
+  "target_repository": "https://github.com/FreeBIRDHub/freebird.eil67.reference-definitions.shared",
+  "target_tag": "v2.0.0",
+  "content": "Registered artefacts, module identities, and module versions are unchanged.",
+  "changes": "Active repository locations and workspace commit lock updated for FreeBIRDHub.",
+  "scope": "The selected source release and its Git history; historical refs and releases remain upstream."
+}

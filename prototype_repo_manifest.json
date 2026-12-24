@@ -1,0 +1,14 @@
+{
+  "dependency_resolution": "recursive",
+  "modules": [
+    {
+      "module_id": "freebird.reference-definitions.shared",
+      "path": ".",
+      "version": "v1.3.0"
+    }
+  ],
+  "publication_release": "v1.3.0",
+  "root_module_id": "freebird.reference-definitions.shared",
+  "schema_version": 2,
+  "smcubes_standard": "2.0"
+}

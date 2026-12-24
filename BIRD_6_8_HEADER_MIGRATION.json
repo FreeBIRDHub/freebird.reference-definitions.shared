@@ -1,0 +1,202 @@
+{
+  "baseline_tag": "v9.7.0",
+  "baseline_commit": "1a82d93b90f06b26133f72075662e2ed66a22cc5",
+  "version": "v9.7.0-ecb68.1",
+  "branch": "feat/match_ecb_file_headers",
+  "files": [
+    {
+      "path": "artefacts/smcubes_artefacts/maintenance_agency.csv",
+      "rows": 4,
+      "old_header": [
+        "MAINTENANCE_AGENCY_ID",
+        "CODE",
+        "NAME",
+        "DESCRIPTION"
+      ],
+      "header": [
+        "MAINTENANCE_AGENCY_ID",
+        "CODE",
+        "NAME",
+        "DESCRIPTION",
+        "DELETED"
+      ],
+      "old_sha256": "99ad23d38eb1398390f9686d90c4d08ef80493f9b2c4551e3a2439de008d8ac4",
+      "sha256": "2ef5e790b7bdcc602ea42b41d5c3f1da11ef66b0febebaf27bfd5a2aaf01b1b5"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/facet_item.csv",
+      "rows": 134,
+      "old_header": [
+        "ID",
+        "MAINTENANCE_AGENCY_ID",
+        "FACET_ID",
+        "FACET_ITEM_TYPE",
+        "OBSERVATION_VALUE",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "ID",
+        "FACET_ID",
+        "FACET_ITEM_TYPE",
+        "OBSERVATION_VALUE",
+        "MAINTENANCE_AGENCY_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "fc1220161ce67288beb6ee1d6fd9864adcd45d9011f84a2b6d5025698ccbce7e",
+      "sha256": "099455a6c417c2c87bacbc9b1362d8b3a7129ac4f8ea5554680b7b425830f444"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/legal_reference.csv",
+      "rows": 366,
+      "old_header": [
+        "ID",
+        "MAINTENANCE_AGENCY_ID",
+        "LEGAL_TEXT_ID",
+        "OBJECT_TYPE",
+        "OBJECT_ID",
+        "ARTICLE",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "ID",
+        "OBJECT_TYPE",
+        "OBJECT_ID",
+        "LEGAL_TEXT_ID",
+        "ARTICLE",
+        "MAINTENANCE_AGENCY_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "fb3858c3303706b171c914f110b86d39d773bd36af8498c49bbae70312d5d7b3",
+      "sha256": "e517e9c889637ca2f4fb38409dd2efc4c6c754c067d35a8f8efd0bd8a67b76f6"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/classification.csv",
+      "rows": 0,
+      "old_header": [
+        "MAINTENANCE_AGENCY_ID",
+        "CLASSIFICATION_ID",
+        "CODE",
+        "NAME",
+        "CATEGORY",
+        "DESCRIPTION",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "CLASSIFICATION_ID",
+        "CODE",
+        "NAME",
+        "DESCRIPTION",
+        "MAINTENANCE_AGENCY_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "3df1bc264af7fac8febd7fe59eb4a6bf17434cabd54ccb3a59d6ec0b0550ea97",
+      "sha256": "b3382038b791626cfa92d0fe77618a8d645a6334d10380b3e5320681804fb40c"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/classification_assignment.csv",
+      "rows": 0,
+      "old_header": [
+        "ID",
+        "MAINTENANCE_AGENCY_ID",
+        "OBJECT_TYPE",
+        "OBJECT_ID",
+        "CLASSIFICATION_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "ID",
+        "OBJECT_TYPE",
+        "OBJECT_ID",
+        "CLASSIFICATION_ID",
+        "MAINTENANCE_AGENCY_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "d66d2e765c3b17b616330a7398dedbe7b7054128adcdc2302abd3b33919ad6bd",
+      "sha256": "2f32cf31e4ba95c9cbfd2f387d10cc621e39364e755f07092bcacd449fb0886d"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/framework_version.csv",
+      "rows": 4,
+      "old_header": [
+        "ID",
+        "MAINTENANCE_AGENCY_ID",
+        "FRAMEWORK_ID",
+        "VERSION_ID",
+        "IS_DRAFT",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "ID",
+        "MAINTENANCE_AGENCY_ID",
+        "FRAMEWORK_ID",
+        "IS_DRAFT",
+        "VERSION_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "6285675634bac9c7d418a70a09e2689317366d2d98c238a698cf0a339a48b7bf",
+      "sha256": "cf3bf0039b4471b42bb7963b534fbf5d0e66025c57380126e1f4d6ee32bd3a94"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/framework.csv",
+      "rows": 4,
+      "old_header": [
+        "MAINTENANCE_AGENCY_ID",
+        "FRAMEWORK_ID",
+        "NAME",
+        "CODE",
+        "DESCRIPTION"
+      ],
+      "header": [
+        "MAINTENANCE_AGENCY_ID",
+        "FRAMEWORK_ID",
+        "NAME",
+        "CODE",
+        "DESCRIPTION",
+        "REPORTING_POPULATION",
+        "OTHER_LINKS",
+        "ORDER_NUMBER",
+        "FRAMEWORK_STATUS"
+      ],
+      "old_sha256": "38b968332ef02c3fe32178043d202864ec4fb8c174bb607febf94cd944bc8730",
+      "sha256": "5d815bf8fdee13ff74941a213e2ec685a6abdc107de15a28bad98643159cc7a0"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/legal_text.csv",
+      "rows": 38,
+      "old_header": [
+        "LEGAL_TEXT_ID",
+        "MAINTENANCE_AGENCY_ID",
+        "LEGAL_CODE",
+        "LEGAL_DESCRIPTION",
+        "BUSINESS_DESCRIPTION",
+        "LEGAL_TEXT_URL",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "LEGAL_TEXT_ID",
+        "LEGAL_CODE",
+        "LEGAL_DESCRIPTION",
+        "BUSINESS_DESCRIPTION",
+        "LEGAL_TEXT_URL",
+        "MAINTENANCE_AGENCY_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "b17b7ab8291d6f76c3fc14dbab0a42c5b74db01630550779aa0f6b64b4c8d06f",
+      "sha256": "0eff813069217d66a66803f4c4d452cea7106d853e5b7b4f4bb4796c32e0d854"
+    }
+  ],
+  "archived_removed_values": [],
+  "compatibility_notes": []
+}

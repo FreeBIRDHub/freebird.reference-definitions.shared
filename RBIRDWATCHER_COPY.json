@@ -1,0 +1,11 @@
+{
+  "source_repository": "https://github.com/FreeBIRDHub/freebird.eil67.reference-definitions.shared",
+  "source_commit": "e3d3eeab761c47e0080395ba8134b55aeb4fbbca",
+  "source_tag": "v4.0.0",
+  "target_repository": "https://github.com/RBirdwatcher/freebird.eil67.reference-definitions.shared",
+  "target_tag": "v4.0.0",
+  "copied_on": "2026-11-13",
+  "content": "Selected module versions, registered artefacts, fixture content and software pins are unchanged.",
+  "changes": "Active repository locations and dependency commit pins now identify the RBirdwatcher copies.",
+  "history": "Selected source commit ancestry is retained. Only the selected release tag is published in the new repository. Historical tags and provenance remain upstream."
+}

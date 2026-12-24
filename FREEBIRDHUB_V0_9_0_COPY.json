@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "copied_on": "2026-11-18",
+  "version": "v0.9.0",
+  "repository": "FreeBIRDHub/freebird.eil67.reference-definitions.shared",
+  "source": {
+    "repository_url": "https://github.com/RBirdwatcher/freebird.eil67.reference-definitions.shared",
+    "ref": "v9.7.0",
+    "commit": "1a82d93b90f06b26133f72075662e2ed66a22cc5",
+    "version": "v9.7.0"
+  },
+  "history_preserved": true,
+  "csv_content_unchanged": true,
+  "scope": "Workspace and transitive module manifest dependencies"
+}
